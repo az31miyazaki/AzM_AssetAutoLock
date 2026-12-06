@@ -1,0 +1,27 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "AzM Asset Auto Lock",
+	"Description": "An Editor plugin that automatically requests remote file locks (GongFeng) for existing assets upon their first modification. Designed to work seamlessly with UGit to prevent binary asset conflicts. Tip: Use '[AzM]' in the Output Log to filter plugin logs.",
+	"Category": "Editor",
+	"CreatedBy": "Azathoth_Miyazaki",
+	"CreatedByURL": "https://space.bilibili.com/3691001338137341",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "AzM_AssetAutoLock",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit",
+			"WhitelistPlatforms": [
+				"Win64"
+			]
+		}
+	]
+}
